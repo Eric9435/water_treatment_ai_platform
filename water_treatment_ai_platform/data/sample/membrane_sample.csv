@@ -1,0 +1,4 @@
+skid_name,membrane_type,feed_pressure_bar,permeate_pressure_bar,feed_flow_m3_h,permeate_flow_m3_h,reject_flow_m3_h,feed_tds_mg_l,permeate_tds_mg_l
+RO-01,RO,12.0,1.2,40,28,12,800,28
+RO-02,RO,13.0,1.5,42,27,15,920,44
+UF-01,UF,4.5,0.5,50,45,5,120,15

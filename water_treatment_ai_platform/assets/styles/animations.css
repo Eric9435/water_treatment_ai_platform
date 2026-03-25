@@ -1,0 +1,106 @@
+.fade-in {
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.float-card {
+  animation: floatCard 3s ease-in-out infinite;
+}
+
+.pulse-risk {
+  animation: pulseRisk 1.7s infinite;
+}
+
+.kpi-glow-green {
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.35);
+}
+
+.kpi-glow-yellow {
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.35);
+}
+
+.kpi-glow-red {
+  box-shadow: 0 0 14px rgba(239, 68, 68, 0.40);
+}
+
+.kpi-glow-blue {
+  box-shadow: 0 0 14px rgba(96, 165, 250, 0.35);
+}
+
+.alarm-critical {
+  animation: pulseCritical 1.2s infinite;
+}
+
+.alarm-warning {
+  animation: pulseWarning 1.8s infinite;
+}
+
+.scada-card-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.scada-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatCard {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseRisk {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.86;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pulseCritical {
+  0% {
+    box-shadow: 0 0 8px rgba(239, 68, 68, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(239, 68, 68, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 8px rgba(239, 68, 68, 0.25);
+  }
+}
+
+@keyframes pulseWarning {
+  0% {
+    box-shadow: 0 0 8px rgba(250, 204, 21, 0.20);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(250, 204, 21, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 8px rgba(250, 204, 21, 0.20);
+  }
+}

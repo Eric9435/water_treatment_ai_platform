@@ -1,0 +1,4 @@
+pump_name,line_name,flow_m3_h,head_m,power_kw,current_a,runtime_hr,suction_pressure_bar
+Feed Pump-01,Intake Line,85,32,18.5,31,14,2.2
+Transfer Pump-01,Clean Water Line,72,28,15.2,26,12,2.4
+RO Feed Pump-01,RO Feed Line,40,58,22.0,34,16,1.8

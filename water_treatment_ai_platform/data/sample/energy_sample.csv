@@ -1,0 +1,4 @@
+area_name,power_kw,hours,treated_water_m3,chemical_cost_mmk,energy_cost_mmk
+Treatment Block A,100,14,980,125000,340000
+Membrane Block,120,12,820,145000,370000
+Pump House,80,16,1100,98000,300000

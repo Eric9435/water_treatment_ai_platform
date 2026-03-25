@@ -1,0 +1,4 @@
+sample_name,source_type,ph,turbidity_ntu,tds_mg_l,conductivity_us_cm,chlorine_mg_l,hardness_mg_l
+Raw Water A,River,7.2,14.5,220,410,0.2,130
+Raw Water B,Lake,7.0,6.5,260,470,0.25,145
+Treated Water A,Plant Outlet,7.3,1.2,180,320,0.45,110

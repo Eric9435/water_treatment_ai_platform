@@ -1,0 +1,219 @@
+:root {
+  --bg-main: linear-gradient(180deg, #07111f 0%, #0b1626 45%, #0f1f35 100%);
+  --bg-card: rgba(16, 27, 43, 0.92);
+  --bg-soft: rgba(255,255,255,0.05);
+  --border-soft: rgba(255,255,255,0.08);
+  --text-main: #f4f8ff;
+  --text-soft: #bdcbe0;
+  --text-muted: #8ca0bf;
+  --green: #22c55e;
+  --yellow: #facc15;
+  --red: #ef4444;
+  --blue: #60a5fa;
+}
+
+.stApp {
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.block-container {
+  max-width: 1450px;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+section[data-testid="stSidebar"] {
+  background: rgba(8, 16, 29, 0.98);
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+.hero-card {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 1.2rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+}
+
+.hero-subtitle {
+  font-size: 0.98rem;
+  color: var(--text-soft);
+}
+
+.kpi-card {
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-soft);
+  text-align: center;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.kpi-label {
+  font-size: 0.84rem;
+  color: var(--text-soft);
+  margin-top: 0.3rem;
+}
+
+.section-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.14);
+}
+
+.ai-card {
+  background: linear-gradient(135deg, rgba(29,78,216,0.16), rgba(16,185,129,0.12));
+  border: 1px solid rgba(96,165,250,0.2);
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ai-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #dbeafe;
+  margin-bottom: 0.5rem;
+}
+
+.ai-item {
+  color: #eef4ff;
+  margin-bottom: 0.35rem;
+}
+
+.status-normal {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.status-warning {
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+.status-critical {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.badge-green {
+  background: rgba(34,197,94,0.18);
+  color: #4ade80;
+}
+
+.badge-yellow {
+  background: rgba(250,204,21,0.18);
+  color: #fde047;
+}
+
+.badge-red {
+  background: rgba(239,68,68,0.18);
+  color: #f87171;
+}
+
+.risk-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 1rem;
+}
+
+.risk-box {
+  background: rgba(255,255,255,0.05);
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.risk-box-title {
+  color: var(--text-soft);
+  font-size: 0.82rem;
+}
+
+.risk-box-value {
+  color: #ffffff;
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-top: 0.35rem;
+}
+
+.table-card {
+  background: rgba(255,255,255,0.04);
+  border-radius: 16px;
+  padding: 0.75rem;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.caption, small {
+  color: var(--text-muted);
+}
+
+[data-testid="stMetric"] {
+  background: rgba(255,255,255,0.04);
+  border-radius: 14px;
+  padding: 10px;
+}
+
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div,
+textarea {
+  background: rgba(12, 23, 39, 0.95) !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(255,255,255,0.08) !important;
+  color: #ffffff !important;
+}
+
+input, textarea {
+  color: #ffffff !important;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+  background: linear-gradient(135deg, #1d4ed8, #0f9aac);
+  color: white !important;
+  border: none !important;
+  border-radius: 12px !important;
+  padding: 0.72rem 1rem !important;
+  font-weight: 600 !important;
+  box-shadow: 0 8px 20px rgba(15,154,172,0.22);
+}
+
+#MainMenu {
+  visibility: hidden;
+}
+
+footer {
+  visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+  background: transparent;
+}
