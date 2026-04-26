@@ -8,3 +8,4 @@ reportlab
 matplotlib
 asyncua
 pymodbus
+streamlit-autorefresh
