@@ -1,26 +1,16 @@
-# Water Treatment AI Platform
+# Water Treatment AI Platform — Application
 
-Offline AI-based monitoring, diagnostics, forecasting, reporting, and digital twin platform for water treatment plant systems.
+Streamlit water-quality, membrane, pump, energy, machine-learning, and simulation prototype.
 
-## Modules
-- Water Quality Analysis
-- Membrane Diagnostics
-- Pump Diagnostics
-- Energy Analysis
-- AI Prediction
-- Forecast
-- Compare
-- Upload CSV
-- Reports
-- Executive Summary
-- Digital Twin
-- PLC/SCADA Ready
+## Run from this directory
 
-## Stack
-- Python
-- Streamlit
-- Pandas
-- Plotly
-- Scikit-learn
-- SQLite
-- ReportLab
+Use Python 3 and a virtual environment.
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+Use an activated Python virtual environment. `python -m ai.train` trains the sample classifier. `python run_realtime.py` continuously rewrites the sample replay output. Sample models require independent field-data validation.
+
+For full project features, architecture, configuration, and limitations, see the [repository README](../README.md).
